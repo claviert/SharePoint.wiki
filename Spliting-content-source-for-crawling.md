@@ -7,15 +7,15 @@ Deleted existing content sources referring to my HNSCs
 Enable a property of the SSA called AllowCrawlHostHeader:
 
 Powershell
-$ssa = Get-SPEnterpriseSearchServiceApplication "Search Service Application"
-$ssa.SetProperty("AllowCrawlHostHeader",1)
-$ssa.Update()
+
+`$ssa = Get-SPEnterpriseSearchServiceApplication "Search Service Application"`
+`$ssa.SetProperty("AllowCrawlHostHeader",1)`
+`$ssa.Update()`
 
 Do not run during business hours
 
 Restarted the SharePoint Search Host controller service in Services.msc
  
-
 Created a new content source:
 
 Crawl settings --> Only crawl the Site Collection of each start address
