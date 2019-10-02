@@ -9,7 +9,9 @@ Enable a property of the SSA called AllowCrawlHostHeader:
 Powershell
 
 `$ssa = Get-SPEnterpriseSearchServiceApplication "Search Service Application"`
+
 `$ssa.SetProperty("AllowCrawlHostHeader",1)`
+
 `$ssa.Update()`
 
 Do not run during business hours
